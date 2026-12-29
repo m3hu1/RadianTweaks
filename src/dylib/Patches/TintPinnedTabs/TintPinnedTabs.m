@@ -33,7 +33,6 @@ RT_PATCH(TintPinnedTabs) {
     .key = @"tintPinnedTabs",
     .order = 66,
     .title = @"Tint Pinned Tabs",
-    .detail = @"Colors the selected pinned tab and its loading bar to match its icon.",
     .section = @"Tabs & Gestures",
     .color = RTColorIndigo,
     .glyph = @"<rect x='8' y='8' width='28' height='28' rx='8'/><path fill='white' stroke='none' d='M22 14C25.5 18 27.5 20.5 27.5 23.5A5.5 5.5 0 0 1 16.5 23.5C16.5 20.5 18.5 18 22 14Z'/>",
