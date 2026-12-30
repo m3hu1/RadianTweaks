@@ -21,6 +21,8 @@ static void Install(RTPatch *patch) {
 static void Apply(RTPatch *patch) {
     [RTClosedDim setOn:patch->on];
     for (NSView *row in RTViews(RTRadianTabRow)) [RTClosedDim update:row];
+    // Folders, and what changes later, are found through the lists. Open ones may not be laid out again for a while.
+    if (patch->on) for (NSView *list in RTViews(RTRadianTabList)) [RTClosedDim updateList:list];
 }
 
 static NSString *Verify(RTPatch *patch) { return [RTClosedDim problem:patch->on]; }
